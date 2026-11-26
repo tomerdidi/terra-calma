@@ -1,0 +1,6 @@
+{
+  "name": "Terra Calma — כלי קרמיקה בעבודת יד",
+  "description": "כלי אוכל ונוי מקרמיקה בעבודת יד. מינימליזם אורגני, חימר גולמי וגלזורות טבעיות בגווני אדמה ומנטה פסטלי.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
